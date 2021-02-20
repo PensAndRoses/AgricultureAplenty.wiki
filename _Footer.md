@@ -1,1 +1,1 @@
-> This wiki will be a work in progress until the progressions of the pack is more defined and the feature overlap is dealt with _(e.g. there's two different 'trough' blocks, both with slightly different functionality)_
+This wiki will be a work in progress until the progressions of the pack is more defined and the feature overlap is dealt with _(e.g. there's two different 'trough' blocks, both with slightly different functionality)_
